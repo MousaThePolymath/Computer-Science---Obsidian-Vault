@@ -1,0 +1,1 @@
+- Difference Between Internal JS and Inline JS

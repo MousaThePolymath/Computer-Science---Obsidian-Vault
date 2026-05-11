@@ -1,0 +1,7 @@
+- اية الفرق بين ال Reference Type و ال Value Type ؟
+- اية الفرق بين ال Var و ال Dynamic ؟
+- اية وجه الشبه او الفرق بين  ال object  و ال Dynamic ؟
+- اية الفرق بين ال Interface و ال Abstract Class ؟
+- اية الى هيحصل لل Paramaterless Constructor الى الكومبيلرو بيعملة تلقائى لو انا عملت Paramterized Constructor ؟
+- اشرح ال Multiple Inheritance و اشرح مشكلتة ؟ ال Diamond Problem
+- اية الفرق بين ال Class و الـ Struct ؟

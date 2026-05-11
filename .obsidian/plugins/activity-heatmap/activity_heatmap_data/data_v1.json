@@ -1,0 +1,433 @@
+{
+  "checkpoints": {
+    "Front-End/HTML/Intro to HTML.md": {
+      "mtime": 1746983834142,
+      "wordCount": 7,
+      "fileSize": 65
+    },
+    "Front-End/HTML/HTML.md": {
+      "mtime": 1746983784840,
+      "wordCount": 31,
+      "fileSize": 230
+    },
+    "Front-End/HTML/Basic Tags.md": {
+      "mtime": 1746984099072,
+      "wordCount": 6,
+      "fileSize": 38
+    },
+    "Front-End/Front-End.md": {
+      "mtime": 1753399149444,
+      "wordCount": 23,
+      "fileSize": 169
+    },
+    "Resources.md": {
+      "mtime": 1740678770112,
+      "wordCount": 2,
+      "fileSize": 21
+    },
+    "Meta Vault/Problems.md": {
+      "mtime": 1736196627726,
+      "wordCount": 21,
+      "fileSize": 113
+    },
+    "Meta Vault/Meta Vault.md": {
+      "mtime": 1736196544163,
+      "wordCount": 24,
+      "fileSize": 170
+    },
+    "Random Note/Random Note.md": {
+      "mtime": 1758517468697,
+      "wordCount": 24,
+      "fileSize": 167
+    },
+    "Random Note/Base64.md": {
+      "mtime": 1758517535068,
+      "wordCount": 2,
+      "fileSize": 88
+    },
+    "JavaScript/Variables.md": {
+      "mtime": 1746987601810,
+      "wordCount": 3,
+      "fileSize": 38
+    },
+    "JavaScript/JavaScript.md": {
+      "mtime": 1746987583486,
+      "wordCount": 29,
+      "fileSize": 232
+    },
+    "JavaScript/Intro To JavaScript.md": {
+      "mtime": 1746986949326,
+      "wordCount": 8,
+      "fileSize": 46
+    },
+    "dot Net Framework/Random Notes/Random Notes.md": {
+      "mtime": 1736193567035,
+      "wordCount": 48,
+      "fileSize": 347
+    },
+    "dot Net Framework/Random Notes/dot NET Under the hood.md": {
+      "mtime": 1736193566893,
+      "wordCount": 685,
+      "fileSize": 4406
+    },
+    "dot Net Framework/Interview Questions.md": {
+      "mtime": 1751215023373,
+      "wordCount": 85,
+      "fileSize": 579
+    },
+    "dot Net Framework/dot Net Framework.md": {
+      "mtime": 1764480156424,
+      "wordCount": 53,
+      "fileSize": 405
+    },
+    "dot Net Framework/Dark Area of .NET Framework.md": {
+      "mtime": 1751653172558,
+      "wordCount": 231,
+      "fileSize": 1099
+    },
+    "dot Net Framework/C Sharp/Tips.md": {
+      "mtime": 1735483573962,
+      "wordCount": 33,
+      "fileSize": 183
+    },
+    "dot Net Framework/C Sharp/OOP/OOP.md": {
+      "mtime": 1751192949317,
+      "wordCount": 42,
+      "fileSize": 383
+    },
+    "dot Net Framework/C Sharp/OOP/Full Property.md": {
+      "mtime": 1751192929056,
+      "wordCount": 2,
+      "fileSize": 1
+    },
+    "dot Net Framework/C Sharp/OOP/Encapsulation.md": {
+      "mtime": 1751192921632,
+      "wordCount": 3,
+      "fileSize": 18
+    },
+    "dot Net Framework/C Sharp/OOP/Drawing 2025-06-26 23.54.22.excalidraw.md": {
+      "mtime": 1750975960118,
+      "wordCount": 114,
+      "fileSize": 10754
+    },
+    "dot Net Framework/C Sharp/C Sharp.md": {
+      "mtime": 1764480156418,
+      "wordCount": 60,
+      "fileSize": 499
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Virtual Methods.md": {
+      "mtime": 1745751064193,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Value & Reference Types.md": {
+      "mtime": 1746044721610,
+      "wordCount": 218,
+      "fileSize": 1306
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Struct.md": {
+      "mtime": 1745749946467,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Static VS Dynamic.md": {
+      "mtime": 1746049380144,
+      "wordCount": 5,
+      "fileSize": 25
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Polymorphism.md": {
+      "mtime": 1745748810390,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Namespace.md": {
+      "mtime": 1746057379629,
+      "wordCount": 1,
+      "fileSize": 3
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Loops.md": {
+      "mtime": 1746060839426,
+      "wordCount": 49,
+      "fileSize": 284
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Interface.md": {
+      "mtime": 1745748769519,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Inheritance.md": {
+      "mtime": 1745748761444,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Field & Properties.md": {
+      "mtime": 1746057391481,
+      "wordCount": 351,
+      "fileSize": 2137
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Enum.md": {
+      "mtime": 1745748968936,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Encapsulation.md": {
+      "mtime": 1746051900770,
+      "wordCount": 122,
+      "fileSize": 750
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Delegates and Events.md": {
+      "mtime": 1745748823617,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Class and Object.md": {
+      "mtime": 1746048928222,
+      "wordCount": 120,
+      "fileSize": 684
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Constructor.md": {
+      "mtime": 1746052419646,
+      "wordCount": 116,
+      "fileSize": 684
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/C Sharp Concepts.md": {
+      "mtime": 1746060787807,
+      "wordCount": 188,
+      "fileSize": 1694
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Array.md": {
+      "mtime": 1746065366484,
+      "wordCount": 542,
+      "fileSize": 3112
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Access modifiers.md": {
+      "mtime": 1746050680252,
+      "wordCount": 206,
+      "fileSize": 1716
+    },
+    "dot Net Framework/C Sharp/C Sharp Concepts/Abstract Class.md": {
+      "mtime": 1745748771391,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "DBMS/SQL Server - Excalidraw.md": {
+      "mtime": 1764076989235,
+      "wordCount": 64,
+      "fileSize": 2397
+    },
+    "DBMS/DBMS.md": {
+      "mtime": 1736194149635,
+      "wordCount": 31,
+      "fileSize": 262
+    },
+    "Culture/Expressions.md": {
+      "mtime": 1753399131773,
+      "wordCount": 33,
+      "fileSize": 176
+    },
+    "Culture/Culture.md": {
+      "mtime": 1751194599409,
+      "wordCount": 23,
+      "fileSize": 173
+    },
+    "Computer Science.md": {
+      "mtime": 1765882713767,
+      "wordCount": 111,
+      "fileSize": 1154
+    },
+    "Computer Science (2).md": {
+      "mtime": 1740678770173,
+      "wordCount": 40,
+      "fileSize": 326
+    },
+    "Computer Science (1).md": {
+      "mtime": 1739313185444,
+      "wordCount": 38,
+      "fileSize": 297
+    },
+    "Bubble.io.md": {
+      "mtime": 1740955133927,
+      "wordCount": 1,
+      "fileSize": 25
+    },
+    "Vendors/Dell/Dell.md": {
+      "mtime": 1763371402834,
+      "wordCount": 25,
+      "fileSize": 212
+    },
+    "Vendors/Vendors.md": {
+      "mtime": 1763375302970,
+      "wordCount": 29,
+      "fileSize": 293
+    },
+    "Vendors/Dell/PowerFlex.md": {
+      "mtime": 1763371400851,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "Vendors/Intel/vPro.md": {
+      "mtime": 1763379602371,
+      "wordCount": 193,
+      "fileSize": 1387
+    },
+    "Vendors/Intel/Intel.md": {
+      "mtime": 1763375302927,
+      "wordCount": 23,
+      "fileSize": 165
+    },
+    "out-of-band management.md": {
+      "mtime": 1763379401749,
+      "wordCount": 230,
+      "fileSize": 1651
+    },
+    "KVM.md": {
+      "mtime": 1763379079544,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "Search On.md": {
+      "mtime": 1763380861168,
+      "wordCount": 11,
+      "fileSize": 40
+    },
+    "Untitled.md": {
+      "mtime": 1765289146004,
+      "wordCount": 2,
+      "fileSize": 44
+    },
+    "RDP vs OOB.md": {
+      "mtime": 1773104395981,
+      "wordCount": 120,
+      "fileSize": 983
+    },
+    "RDP (in-band-tools).md": {
+      "mtime": 1763380716855,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "Vendors/Dell/VxRails.md": {
+      "mtime": 1763371367603,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "Cybersecurity/Cybersecurity.md": {
+      "mtime": 1763743780151,
+      "wordCount": 23,
+      "fileSize": 173
+    },
+    "Cybersecurity/Untitled.md": {
+      "mtime": 1763743776323,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "dot Net Framework/C Sharp/dot net Draw.excalidraw.md": {
+      "mtime": 1762538498084,
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "شرح الـ SIEM! كيف يتم تجميع معلومات عن الإختراقات؟.md": {
+      "mtime": 1765289146040,
+      "wordCount": 2,
+      "fileSize": 44
+    },
+    "SEIM.md": {
+      "mtime": 1765289119131,
+      "wordCount": 1,
+      "fileSize": 0
+    }
+  },
+  "activityOverTime": {
+    "2025-11-17": {
+      "wordCount": 723,
+      "fileSize": 5587
+    },
+    "2025-02-27": {
+      "wordCount": 12,
+      "fileSize": 174
+    },
+    "2025-09-22": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-01-06": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-05-11": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-07-25": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-06-29": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-02-12": {
+      "wordCount": 12,
+      "fileSize": 174
+    },
+    "2025-07-04": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2024-12-29": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-06-27": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-11-07": {
+      "wordCount": 1,
+      "fileSize": 0
+    },
+    "2025-04-27": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-04-30": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-05-01": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-03-03": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-11-21": {
+      "wordCount": 26,
+      "fileSize": 227
+    },
+    "2025-11-25": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-11-26": {
+      "wordCount": 6,
+      "fileSize": 113
+    },
+    "2025-11-30": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2025-12-09": {
+      "wordCount": 76,
+      "fileSize": 644
+    },
+    "2025-12-16": {
+      "wordCount": 0,
+      "fileSize": 0
+    },
+    "2026-03-10": {
+      "wordCount": 1,
+      "fileSize": 1
+    }
+  }
+}

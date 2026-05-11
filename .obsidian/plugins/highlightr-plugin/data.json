@@ -1,0 +1,18 @@
+{
+  "highlighterStyle": "none",
+  "highlighterMethods": "inline-styles",
+  "highlighters": {
+    "Red": "#FF5582A6",
+    "Yellow": "#FFF3A3A6",
+    "Green": "#BBFABBA6",
+    "Blue": "#ADCCFFA6",
+    "Grey": "#CACFD9A6"
+  },
+  "highlighterOrder": [
+    "Red",
+    "Yellow",
+    "Green",
+    "Blue",
+    "Grey"
+  ]
+}

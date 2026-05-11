@@ -1,0 +1,181 @@
+{
+  "checkpoints": {
+    "DBMS/DBMS.md": {
+      "mtime": 1736194149635,
+      "wordCount": 31,
+      "fileSize": 262
+    },
+    "C#/Drawing 2024-12-29 16.24.52.excalidraw.md": {
+      "mtime": 1736193566721,
+      "wordCount": 224,
+      "fileSize": 21307
+    },
+    "C#/C#.md": {
+      "mtime": 1735482963428,
+      "wordCount": 27,
+      "fileSize": 236
+    },
+    "dot Net Framework/C#/Drawing 2024-12-29 16.24.52.excalidraw.md": {
+      "mtime": 1736049046738,
+      "wordCount": 221,
+      "fileSize": 21510
+    },
+    "dot Net Framework/C#/dot net Draw.excalidraw.md": {
+      "mtime": 1736050267484,
+      "wordCount": 220,
+      "fileSize": 21500
+    },
+    "DBMS/Attacments/Attacments.md": {
+      "mtime": 1736051711643,
+      "wordCount": 31,
+      "fileSize": 260
+    },
+    "dot Net Framework/C#/Tips.md": {
+      "mtime": 1735483573962,
+      "wordCount": 33,
+      "fileSize": 183
+    },
+    "DBMS/Attacments/INDEX OFAttacments.md": {
+      "mtime": 1736051578150,
+      "wordCount": 23,
+      "fileSize": 179
+    },
+    "dot Net Framework/C#/C#.md": {
+      "mtime": 1736053536349,
+      "wordCount": 38,
+      "fileSize": 334
+    },
+    "test/test.md": {
+      "mtime": 1736053349373,
+      "wordCount": 23,
+      "fileSize": 156
+    },
+    "dot Net Framework/dot Net Framework.md": {
+      "mtime": 1739313185441,
+      "wordCount": 53,
+      "fileSize": 405
+    },
+    "dot Net Framework/C Sharp/C#.md": {
+      "mtime": 1736053616856,
+      "wordCount": 32,
+      "fileSize": 280
+    },
+    "dot Net Framework/C Sharp/C Sharp.md": {
+      "mtime": 1736053635262,
+      "wordCount": 41,
+      "fileSize": 345
+    },
+    "tesst/tesst.md": {
+      "mtime": 1736053779178,
+      "wordCount": 27,
+      "fileSize": 250
+    },
+    "tesst/hgh.md": {
+      "mtime": 1736053748908,
+      "wordCount": 1,
+      "fileSize": 17
+    },
+    "dot Net Framework/C Sharp/Tips.md": {
+      "mtime": 1735483573962,
+      "wordCount": 33,
+      "fileSize": 183
+    },
+    "dot Net Framework/C Sharp/dot net Draw.excalidraw.md": {
+      "mtime": 1736193566828,
+      "wordCount": 274,
+      "fileSize": 24880
+    },
+    "dot Net Framework/Questions.md": {
+      "mtime": 1736069208294,
+      "wordCount": 6,
+      "fileSize": 12
+    },
+    "dot Net Framework/Dark Area of .NET Framework.md": {
+      "mtime": 1736073131637,
+      "wordCount": 144,
+      "fileSize": 727
+    },
+    "dot Net Framework/Note on Base Class Library (BCL).md": {
+      "mtime": 1736073488949,
+      "wordCount": 661,
+      "fileSize": 4202
+    },
+    "dot Net Framework/Random Notes/Random Notes.md": {
+      "mtime": 1736193567035,
+      "wordCount": 48,
+      "fileSize": 347
+    },
+    "dot Net Framework/Random Notes/dot NET Under the hood.md": {
+      "mtime": 1736193566893,
+      "wordCount": 685,
+      "fileSize": 4406
+    },
+    "DBMS/SQL Server - Excalidraw.md": {
+      "mtime": 1735478083627,
+      "wordCount": 64,
+      "fileSize": 2397
+    },
+    "Meta Vault.md": {
+      "mtime": 1736193629852,
+      "wordCount": 19,
+      "fileSize": 101
+    },
+    "Computer Science.md": {
+      "mtime": 1740678770173,
+      "wordCount": 40,
+      "fileSize": 326
+    },
+    "Meta Vault/Meta Vault.md": {
+      "mtime": 1736196544163,
+      "wordCount": 24,
+      "fileSize": 170
+    },
+    "dot Net Framework/Sortingspec.md": {
+      "mtime": 1736194680078,
+      "wordCount": 6,
+      "fileSize": 39
+    },
+    "Untitled/Untitled.md": {
+      "mtime": 1736195949201,
+      "wordCount": 27,
+      "fileSize": 220
+    },
+    "Meta Vault/Problems.md": {
+      "mtime": 1736196627726,
+      "wordCount": 21,
+      "fileSize": 113
+    },
+    "dot Net Framework/Interview Questions.md": {
+      "mtime": 1739377636263,
+      "wordCount": 35,
+      "fileSize": 206
+    },
+    "Resources.md": {
+      "mtime": 1740678770112,
+      "wordCount": 2,
+      "fileSize": 21
+    }
+  },
+  "activityOverTime": {
+    "2025-01-05": {
+      "wordCount": 12520,
+      "fileSize": 157854
+    },
+    "2024-12-29": {
+      "wordCount": 197,
+      "fileSize": 3255
+    },
+    "2025-01-06": {
+      "wordCount": 256,
+      "fileSize": 2626
+    },
+    "2025-02-12": {
+      "wordCount": 47,
+      "fileSize": 329
+    },
+    "2025-02-27": {
+      "wordCount": 4,
+      "fileSize": 66
+    }
+  }
+}

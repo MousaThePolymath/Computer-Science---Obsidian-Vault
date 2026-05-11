@@ -1,0 +1,27 @@
+#todo
+- [ ] What Exactly CLR do ?
+- [ ] What is Just-in-Time (JIT) Compiler ?
+- [ ] How many Language under .NET Umbrella ? and why the there are many ?
+- [ ] What is the Security Access (CAS), that CLR Provide ?
+- [ ] What Reflection , Inspection, and dynamic invocation of code mean ?
+- [ ] What is Framework Class Library (FCL)?
+- [ ] what is Common Language Specification (CLS)?
+- [ ] what is common system type (CTS)?
+- [ ] What is Non-generic collections Mean ?
+- [ ] What is The Deference Between Generic collections and non-Generic Collections ?
+- [ ] What Thread-safe collections (e.g., `ConcurrentDictionary`). Mean?
+- [ ] is LINQ a part of Base Class Library ?
+- [ ] What Is the Common Intermediate Language  (CIL) ?
+- [ ] What Is Record in C# ?
+- [ ] The (IgnoreCase) at C# 
+- [ ] (this) Keyword
+- [ ] Arrow Function
+- [ ] What is [Required] Mean ? 
+- [ ] The Nullable Variable ?
+- [ ] Discard Operator
+- [ ] Multiple Inheritance
+- [ ] What is Deadlock?
+- [ ] Dependency Injection
+- [ ] What is Virtual Method ?
+- [ ] Static Binding and Dynamic Binding ?
+- [ ] What Is [Intrinsic] Mean ?

@@ -1,0 +1,11 @@
+- Sugar Syntax / Syntax Sugar
+- Short Hand
+- Loosely Coupling
+- Spaghetti Code
+- Deadlock
+- Tigger Team
+- Refactoring
+- Complexity Ceiling
+- AI Slop
+- Technical dept
+- Deadlock

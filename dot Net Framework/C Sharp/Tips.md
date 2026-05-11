@@ -1,0 +1,2 @@
+- First we Study the Language, then we go to the Framework Studying The Language more Difficult Step
+- at Interview Most Questions will be on Basics (on Language) not on the Framework

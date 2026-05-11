@@ -1,0 +1,270 @@
+{
+  "main": {
+    "id": "b2cd9d6727b270b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "6347f183dab84770",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d86df80f297c2f18",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "dca03fc3749f464f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DBMS/DBMS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DBMS"
+            }
+          },
+          {
+            "id": "f05077979d4112cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "aa3900cd36415ac3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DBMS/DBMS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DBMS"
+            }
+          },
+          {
+            "id": "e4e9bec83cd1da39",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Computer Science.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Computer Science"
+            }
+          },
+          {
+            "id": "fe28c6479f16ae2f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "C#/Drawing 2024-12-29 16.24.52.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2024-12-29 16.24.52.excalidraw"
+            }
+          },
+          {
+            "id": "02251e02343ba709",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "DBMS/SQL Server - Excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "SQL Server - Excalidraw"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0cdd5569723fe76f",
+    "type": "split",
+    "children": [
+      {
+        "id": "568ab72e7cd03945",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a52bf85e40ceb64",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "762deca07f57ab63",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "16685f85d6982a87",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5dd1ae54ed055d7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfd70d383d0a54a9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "952193f43042114b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8654af4a0bb53a82",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "692e4a63df99c2ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b09e02bf9c5667b3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {},
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
+    }
+  },
+  "active": "fe28c6479f16ae2f",
+  "lastOpenFiles": [
+    "download_0.png",
+    "download.webp",
+    "download.png",
+    "C#/Tips.md",
+    "C#/Drawing 2024-12-29 16.24.52.excalidraw.md",
+    "DBMS/SQL Server - Excalidraw.md",
+    "C#/C#.md",
+    "Excalidraw/Excalidraw.md",
+    "Computer Science.md",
+    "Excalidraw",
+    "DBMS/DBMS.md",
+    "C#/desktop.ini",
+    "C#",
+    "Untitled.md",
+    "INDUSTRY/INDUSTRY.md",
+    "Excalidraw/Drawing 2024-12-29 15.12.47.excalidraw.md",
+    "Excalidraw/Drawing 2024-12-29 15.13.02.excalidraw.md",
+    "Excalidraw/desktop.ini",
+    "Excalidraw/Drawing 2024-12-15 16.57.12.excalidraw.md",
+    "DBMS/Untitled.md",
+    "INDUSTRY/desktop.ini",
+    "desktop.ini",
+    "INDUSTRY/INDUSTRYygfdg.md",
+    "INDUSTRYygfdg/desktop.ini",
+    "INDUSTRY",
+    "Welcome.md",
+    "Database/desktop.ini",
+    "DBMS"
+  ]
+}

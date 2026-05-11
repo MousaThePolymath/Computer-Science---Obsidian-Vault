@@ -1,0 +1,19 @@
+{
+  "attachmentFolderPath": "./${foldername}_attachments/${filename}",
+  "autoRenameFiles": true,
+  "autoRenameFolder": true,
+  "convertImagesOnDragAndDrop": true,
+  "convertImagesToJpeg": true,
+  "deleteOrphanAttachments": true,
+  "duplicateNameSeparator": "",
+  "jpegQuality": 1,
+  "keepEmptyAttachmentFolders": false,
+  "pastedFileName": "file-${date:YYYYMMDDHHmmssSSS}",
+  "renameAttachmentsOnDragAndDrop": false,
+  "renameCollectedFiles": false,
+  "renameOnlyImages": true,
+  "renamePastedFilesWithKnownNames": false,
+  "toLowerCase": false,
+  "whitespaceReplacement": "",
+  "customTokensStr": ""
+}

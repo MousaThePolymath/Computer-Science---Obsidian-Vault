@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "b2cd9d6727b270b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "6347f183dab84770",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "438e2064a84e28a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "dot Net Framework/Dark Area of .NET Framework.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dark Area of .NET Framework"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0cdd5569723fe76f",
+    "type": "split",
+    "children": [
+      {
+        "id": "568ab72e7cd03945",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a52bf85e40ceb64",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "762deca07f57ab63",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#jhj",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "16685f85d6982a87",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 357.5
+  },
+  "right": {
+    "id": "5dd1ae54ed055d7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfd70d383d0a54a9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "952193f43042114b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8654af4a0bb53a82",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "692e4a63df99c2ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b09e02bf9c5667b3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "dot Net Framework/Random Notes/dot NET Under the hood.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of dot NET Under the hood"
+            }
+          },
+          {
+            "id": "3206d23cd5cf5177",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "hide-folders:Show hidden folders": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false,
+      "activity-heatmap:Open activity heatmap": false,
+      "custom-sort:Toggle custom sorting": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "vault-size-history:Vault size history": false
+    }
+  },
+  "active": "6a52bf85e40ceb64",
+  "lastOpenFiles": [
+    "Epub/Edit and Recompress EPUB.pdf",
+    "Epub/Edit and Recompress EPUB.pdf",
+    "dot Net Framework/Dark Area of .NET Framework.md",
+    "Computer Science.md",
+    "dot Net Framework/dot Net Framework.md",
+    "Meta Vault/Meta Vault.md",
+    "Untitled.md",
+    "DBMS/DBMS.md",
+    "Epub/desktop.ini",
+    "Epub",
+    "Meta Vault/Problems.md",
+    "Meta Vault/_Special Sorting_.md",
+    "DBMS/SQL Server - Excalidraw.md",
+    "Untitled/Untitled.md",
+    "Untitled/waast.md",
+    "Untitled/first.md",
+    "Untitled/aaaa.md",
+    "dot Net Framework/Random Notes/Random Notes.md",
+    "dot Net Framework/sortspec.md",
+    "dot Net Framework/C Sharp/C Sharp.md",
+    "Meta Vault/desktop.ini",
+    "Untitled/desktop.ini",
+    "Meta Vault",
+    "dot Net Framework/C Sharp/C Sharp_attachments/dot net Draw.excalidraw/download.png",
+    "Computer Science (1).md",
+    "C.md",
+    "Excalidraw/Excalidraw.md",
+    "DBMS/DBMS (1).md",
+    "dot Net Framework/C Sharp/Tips.md",
+    "C#/Tips.md",
+    "dot Net Framework/C Sharp/dot net Draw.excalidraw.md",
+    "C#/Drawing 2024-12-29 16.24.52.excalidraw.md",
+    "C#/C#_attachments/Drawing 2024-12-29 16.24.52.excalidraw/download.webp",
+    "C#/C#_attachments/Drawing 2024-12-29 16.24.52.excalidraw/download.png",
+    "C#/C#_attachments/Drawing 2024-12-29 16.24.52.excalidraw/download_0.png",
+    "dot Net Framework/C Sharp/C Sharp_attachments/dot net Draw.excalidraw/download_0.png",
+    "dot Net Framework/C Sharp/C Sharp_attachments/dot net Draw.excalidraw/download.webp",
+    "dot Net Framework/Random Notes/Random Notes_attachments/dot NET Under the hood/desktop.ini",
+    "C#/C#_attachments/Drawing 2024-12-29 16.24.52.excalidraw/desktop.ini",
+    "dot Net Framework/Random Notes/Random Notes_attachments/Random Notes/desktop.ini",
+    "dot Net Framework/C Sharp/C Sharp_attachments/dot net Draw.excalidraw/desktop.ini",
+    "dot Net Framework/Random Notes/dot NET Under the hood.md",
+    "tesst/tesst_attachments/hgh/33044544.jpg",
+    "dot Net Framework/C Sharp/C#_attachments/dot net Draw.excalidraw/download.png",
+    "dot Net Framework/C Sharp/C#_attachments/dot net Draw.excalidraw/download.webp",
+    "dot Net Framework/C Sharp/C#_attachments/dot net Draw.excalidraw/download_0.png"
+  ]
+}
